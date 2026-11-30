@@ -1,0 +1,97 @@
+role_id,career_role,role_family,skill,skill_category,required_level,required_level_score,importance
+CR001,Product Designer,Design,User research,Research,Advanced,4,5
+CR001,Product Designer,Design,UI design,Design,Advanced,4,5
+CR001,Product Designer,Design,Prototyping,Design,Advanced,4,4
+CR001,Product Designer,Design,Design systems,Design,Intermediate,3,4
+CR001,Product Designer,Design,Accessibility,Design,Intermediate,3,3
+CR001,Product Designer,Design,Communication,Soft skills,Advanced,4,4
+CR002,UX Researcher,Design,User interviews,Research,Advanced,4,5
+CR002,UX Researcher,Design,Usability testing,Research,Advanced,4,5
+CR002,UX Researcher,Design,Research synthesis,Research,Advanced,4,5
+CR002,UX Researcher,Design,Survey design,Research,Intermediate,3,3
+CR002,UX Researcher,Design,Data analysis,Analytics,Intermediate,3,3
+CR002,UX Researcher,Design,Communication,Soft skills,Advanced,4,4
+CR003,Frontend Developer,Software,HTML and CSS,Programming,Advanced,4,5
+CR003,Frontend Developer,Software,JavaScript,Programming,Advanced,4,5
+CR003,Frontend Developer,Software,React,Programming,Intermediate,3,4
+CR003,Frontend Developer,Software,Responsive design,Design,Advanced,4,4
+CR003,Frontend Developer,Software,Web accessibility,Design,Intermediate,3,4
+CR003,Frontend Developer,Software,Git,Tools,Intermediate,3,3
+CR004,Data Analyst,Data,SQL,Data,Advanced,4,5
+CR004,Data Analyst,Data,Data visualization,Analytics,Advanced,4,5
+CR004,Data Analyst,Data,Statistics,Analytics,Intermediate,3,4
+CR004,Data Analyst,Data,Python,Programming,Intermediate,3,4
+CR004,Data Analyst,Data,Spreadsheet analysis,Tools,Advanced,4,4
+CR004,Data Analyst,Data,Communication,Soft skills,Intermediate,3,3
+CR005,Product Manager,Product,Product strategy,Strategy,Advanced,4,5
+CR005,Product Manager,Product,Roadmap planning,Strategy,Advanced,4,5
+CR005,Product Manager,Product,Stakeholder management,Soft skills,Advanced,4,5
+CR005,Product Manager,Product,Data analysis,Analytics,Intermediate,3,4
+CR005,Product Manager,Product,User research,Research,Intermediate,3,4
+CR005,Product Manager,Product,Communication,Soft skills,Advanced,4,5
+CR006,Software Engineer,Software,Programming fundamentals,Programming,Advanced,4,5
+CR006,Software Engineer,Software,Data structures and algorithms,Programming,Advanced,4,5
+CR006,Software Engineer,Software,API design,Programming,Intermediate,3,4
+CR006,Software Engineer,Software,Git,Tools,Intermediate,3,4
+CR006,Software Engineer,Software,Software testing,Programming,Intermediate,3,4
+CR006,Software Engineer,Software,SQL,Data,Intermediate,3,3
+CR007,Digital Marketing Specialist,Marketing,Search engine optimization,Marketing,Advanced,4,5
+CR007,Digital Marketing Specialist,Marketing,Content marketing,Marketing,Advanced,4,5
+CR007,Digital Marketing Specialist,Marketing,Campaign analytics,Analytics,Intermediate,3,4
+CR007,Digital Marketing Specialist,Marketing,Social media marketing,Marketing,Intermediate,3,4
+CR007,Digital Marketing Specialist,Marketing,Copywriting,Communication,Advanced,4,4
+CR007,Digital Marketing Specialist,Marketing,A/B testing,Analytics,Intermediate,3,3
+CR008,Cybersecurity Analyst,Security,Threat analysis,Security,Advanced,4,5
+CR008,Cybersecurity Analyst,Security,Network security,Security,Intermediate,3,5
+CR008,Cybersecurity Analyst,Security,Incident response,Security,Intermediate,3,5
+CR008,Cybersecurity Analyst,Security,Risk assessment,Security,Intermediate,3,4
+CR008,Cybersecurity Analyst,Security,Linux,Technical,Intermediate,3,4
+CR008,Cybersecurity Analyst,Security,Security monitoring tools,Tools,Intermediate,3,4
+CR009,Project Manager,Business,Project planning,Management,Advanced,4,5
+CR009,Project Manager,Business,Stakeholder management,Soft skills,Advanced,4,5
+CR009,Project Manager,Business,Risk management,Management,Intermediate,3,4
+CR009,Project Manager,Business,Agile methods,Management,Intermediate,3,4
+CR009,Project Manager,Business,Communication,Soft skills,Advanced,4,5
+CR009,Project Manager,Business,Budget management,Management,Intermediate,3,3
+CR010,Business Analyst,Business,Requirements elicitation,Analysis,Advanced,4,5
+CR010,Business Analyst,Business,Process modeling,Analysis,Intermediate,3,4
+CR010,Business Analyst,Business,SQL,Data,Intermediate,3,4
+CR010,Business Analyst,Business,Data visualization,Analytics,Intermediate,3,4
+CR010,Business Analyst,Business,Stakeholder management,Soft skills,Advanced,4,4
+CR010,Business Analyst,Business,Technical documentation,Communication,Advanced,4,4
+CR011,Cloud Engineer,Infrastructure,Cloud architecture,Cloud,Advanced,4,5
+CR011,Cloud Engineer,Infrastructure,Linux,Technical,Intermediate,3,4
+CR011,Cloud Engineer,Infrastructure,Computer networking,Technical,Intermediate,3,4
+CR011,Cloud Engineer,Infrastructure,Infrastructure as code,Cloud,Intermediate,3,5
+CR011,Cloud Engineer,Infrastructure,Containers,Cloud,Intermediate,3,4
+CR011,Cloud Engineer,Infrastructure,Cloud security,Security,Intermediate,3,5
+CR012,Data Scientist,Data,Python,Programming,Advanced,4,5
+CR012,Data Scientist,Data,Statistics,Analytics,Advanced,4,5
+CR012,Data Scientist,Data,Machine learning,AI and ML,Intermediate,3,5
+CR012,Data Scientist,Data,SQL,Data,Intermediate,3,4
+CR012,Data Scientist,Data,Data visualization,Analytics,Intermediate,3,4
+CR012,Data Scientist,Data,Data storytelling,Communication,Intermediate,3,4
+CR013,Human Resources Specialist,People,Talent acquisition,Human resources,Advanced,4,5
+CR013,Human Resources Specialist,People,Employee relations,Human resources,Intermediate,3,5
+CR013,Human Resources Specialist,People,HR information systems,Tools,Intermediate,3,4
+CR013,Human Resources Specialist,People,Employment regulations,Human resources,Intermediate,3,5
+CR013,Human Resources Specialist,People,Communication,Soft skills,Advanced,4,5
+CR013,Human Resources Specialist,People,Data analysis,Analytics,Beginner,2,3
+CR014,Content Strategist,Marketing,Content strategy,Marketing,Advanced,4,5
+CR014,Content Strategist,Marketing,Search engine optimization,Marketing,Intermediate,3,4
+CR014,Content Strategist,Marketing,Editorial planning,Communication,Advanced,4,4
+CR014,Content Strategist,Marketing,Audience research,Research,Intermediate,3,4
+CR014,Content Strategist,Marketing,Content analytics,Analytics,Intermediate,3,4
+CR014,Content Strategist,Marketing,Writing and editing,Communication,Advanced,4,5
+CR015,Financial Analyst,Finance,Financial modeling,Finance,Advanced,4,5
+CR015,Financial Analyst,Finance,Spreadsheet analysis,Tools,Advanced,4,5
+CR015,Financial Analyst,Finance,Accounting principles,Finance,Intermediate,3,4
+CR015,Financial Analyst,Finance,Data analysis,Analytics,Intermediate,3,4
+CR015,Financial Analyst,Finance,Financial forecasting,Finance,Intermediate,3,4
+CR015,Financial Analyst,Finance,Communication,Soft skills,Intermediate,3,3
+CR016,Machine Learning Engineer,AI and Data,Python,Programming,Advanced,4,5
+CR016,Machine Learning Engineer,AI and Data,Machine learning,AI and ML,Advanced,4,5
+CR016,Machine Learning Engineer,AI and Data,Model evaluation,AI and ML,Advanced,4,5
+CR016,Machine Learning Engineer,AI and Data,Data pipelines,Data engineering,Intermediate,3,4
+CR016,Machine Learning Engineer,AI and Data,Cloud deployment,Cloud,Intermediate,3,4
+CR016,Machine Learning Engineer,AI and Data,Software testing,Programming,Intermediate,3,4

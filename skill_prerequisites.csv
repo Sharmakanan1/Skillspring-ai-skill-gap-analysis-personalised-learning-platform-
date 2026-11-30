@@ -1,0 +1,70 @@
+career_role,skill,prerequisite_skill
+Product Designer,Prototyping,UI design
+Product Designer,Design systems,UI design
+Product Designer,Accessibility,UI design
+UX Researcher,Usability testing,User interviews
+UX Researcher,Research synthesis,User interviews
+UX Researcher,Research synthesis,Usability testing
+UX Researcher,Data analysis,Research synthesis
+Frontend Developer,JavaScript,HTML and CSS
+Frontend Developer,Responsive design,HTML and CSS
+Frontend Developer,Web accessibility,HTML and CSS
+Frontend Developer,React,JavaScript
+Data Analyst,Data visualization,SQL
+Data Analyst,Data visualization,Statistics
+Product Manager,Product strategy,User research
+Product Manager,Product strategy,Data analysis
+Product Manager,Roadmap planning,Product strategy
+Product Manager,Roadmap planning,Stakeholder management
+Software Engineer,Data structures and algorithms,Programming fundamentals
+Software Engineer,API design,Programming fundamentals
+Software Engineer,Software testing,Programming fundamentals
+Digital Marketing Specialist,Search engine optimization,Content marketing
+Digital Marketing Specialist,Campaign analytics,Search engine optimization
+Digital Marketing Specialist,Campaign analytics,Content marketing
+Digital Marketing Specialist,Social media marketing,Content marketing
+Digital Marketing Specialist,Copywriting,Content marketing
+Digital Marketing Specialist,A/B testing,Campaign analytics
+Cybersecurity Analyst,Network security,Linux
+Cybersecurity Analyst,Threat analysis,Network security
+Cybersecurity Analyst,Incident response,Threat analysis
+Cybersecurity Analyst,Risk assessment,Threat analysis
+Cybersecurity Analyst,Security monitoring tools,Network security
+Project Manager,Project planning,Agile methods
+Project Manager,Risk management,Project planning
+Project Manager,Budget management,Project planning
+Business Analyst,Process modeling,Requirements elicitation
+Business Analyst,Data visualization,SQL
+Business Analyst,Stakeholder management,Requirements elicitation
+Business Analyst,Technical documentation,Requirements elicitation
+Business Analyst,Technical documentation,Process modeling
+Cloud Engineer,Containers,Linux
+Cloud Engineer,Infrastructure as code,Containers
+Cloud Engineer,Infrastructure as code,Computer networking
+Cloud Engineer,Cloud architecture,Infrastructure as code
+Cloud Engineer,Cloud security,Cloud architecture
+Data Scientist,Statistics,Python
+Data Scientist,Machine learning,Python
+Data Scientist,Machine learning,Statistics
+Data Scientist,Data visualization,Statistics
+Data Scientist,Data storytelling,Data visualization
+Human Resources Specialist,Employee relations,Communication
+Human Resources Specialist,Talent acquisition,Communication
+Human Resources Specialist,HR information systems,Data analysis
+Human Resources Specialist,Employment regulations,Employee relations
+Content Strategist,Content strategy,Audience research
+Content Strategist,Search engine optimization,Content strategy
+Content Strategist,Editorial planning,Content strategy
+Content Strategist,Content analytics,Content strategy
+Content Strategist,Writing and editing,Editorial planning
+Financial Analyst,Financial modeling,Accounting principles
+Financial Analyst,Financial modeling,Spreadsheet analysis
+Financial Analyst,Financial forecasting,Financial modeling
+Financial Analyst,Data analysis,Accounting principles
+Financial Analyst,Data analysis,Spreadsheet analysis
+Machine Learning Engineer,Machine learning,Python
+Machine Learning Engineer,Model evaluation,Machine learning
+Machine Learning Engineer,Data pipelines,Python
+Machine Learning Engineer,Cloud deployment,Data pipelines
+Machine Learning Engineer,Cloud deployment,Model evaluation
+Machine Learning Engineer,Software testing,Python

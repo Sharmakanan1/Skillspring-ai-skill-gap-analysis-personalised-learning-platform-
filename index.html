@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f8fc">
+  <title>SkillSpring — Your learning dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="learning-progress.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="SkillSpring home">
+        <span class="brand-mark" aria-hidden="true">s</span>
+        <span>skillspring<span class="brand-period">.</span></span>
+      </a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#overview">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3.5" y="3.5" width="7" height="7" rx="1.5" />
+            <rect x="13.5" y="3.5" width="7" height="4" rx="1.5" />
+            <rect x="13.5" y="10.5" width="7" height="10" rx="1.5" />
+            <rect x="3.5" y="13.5" width="7" height="7" rx="1.5" />
+          </svg>
+          <span>Overview</span>
+        </a>
+        <a class="nav-link" href="#careerAnalysis">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="8.5" />
+            <path d="M12 7v5l3.5 2" />
+          </svg>
+          <span>Skill analysis</span>
+          <span class="nav-count" id="navSkillCount">0</span>
+        </a>
+        <a class="nav-link" href="#learning">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5z" />
+            <path d="M4 5.5v16M8 7h8m-8 4h8" />
+          </svg>
+          <span>Learning path</span>
+        </a>
+        <a class="nav-link" href="#achievements">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M8 21h8m-4-4v4m-5-18h10v5a5 5 0 0 1-10 0z" />
+            <path d="M7 6H4v2a4 4 0 0 0 4 4m9-6h3v2a4 4 0 0 1-4 4" />
+          </svg>
+          <span>Achievements</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="coach-card">
+          <div class="coach-spark" aria-hidden="true">✳</div>
+          <p class="coach-title">Your AI coach</p>
+          <p class="coach-copy">A little progress each day adds up.</p>
+          <div class="coach-streak"><span aria-hidden="true">✦</span> <span id="sidebarStreak">0 day streak</span></div>
+        </div>
+        <button class="profile-button" type="button" aria-label="User profile">
+          <span class="avatar">JD</span>
+          <span class="profile-text"><strong>Jordan Davis</strong><small>Product designer</small></span>
+          <span class="profile-more" aria-hidden="true">···</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main-content" id="overview">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuButton" type="button" aria-label="Open navigation" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+        <div class="breadcrumb">My workspace <span>/</span> <strong>Overview</strong></div>
+        <div class="topbar-actions">
+          <div class="today-label"><span class="status-dot"></span> <span id="todayLabel"></span></div>
+          <button class="auth-open-button" id="accountButton" type="button">Log out</button>
+          <button class="icon-button notification-button" type="button" aria-label="Notifications">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9" />
+              <path d="M10 21h4" />
+            </svg>
+            <span class="notification-dot"></span>
+          </button>
+        </div>
+      </header>
+
+      <div class="dashboard">
+        <section class="welcome-row" aria-labelledby="welcomeTitle">
+          <div>
+            <p class="eyebrow">YOUR PERSONAL LEARNING SPACE</p>
+            <h1 id="welcomeTitle">Welcome <span class="wave" aria-hidden="true">✳</span></h1>
+            <p class="welcome-subtitle" id="welcomeSubtitle"></p>
+          </div>
+          <button class="button button-primary" id="assessmentButton" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M12 3v3m0 12v3M3 12h3m12 0h3M5.64 5.64l2.12 2.12m8.48 8.48 2.12 2.12m0-12.72-2.12 2.12m-8.48 8.48-2.12 2.12" />
+              <circle cx="12" cy="12" r="4" />
+            </svg>
+            <span id="assessmentButtonLabel">Start your assessment</span>
+          </button>
+        </section>
+
+        <section class="stats-grid" aria-label="Learning progress">
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-label">Latest confidence</span><span
+                class="stat-icon icon-lilac">↗</span></div>
+            <div class="stat-value" id="readinessValue">—</div>
+            <div class="stat-foot"><span id="readinessFoot">From your latest check-in</span></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-label">Skills assessed</span><span
+                class="stat-icon icon-peach">✳</span></div>
+            <div class="stat-value" id="skillsValue">0<span class="stat-word"> skills</span></div>
+            <div class="stat-foot"><span class="stat-muted">Saved check-ins</span></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-label">Lessons completed</span><span
+                class="stat-icon icon-mint">✦</span></div>
+            <div class="stat-value" id="lessonsValue">0<span class="stat-word"> lessons</span></div>
+            <div class="stat-foot"><span class="stat-muted">Across your learning path</span></div>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span class="stat-label">Learning streak</span><span
+                class="stat-icon icon-blue">◷</span></div>
+            <div class="stat-value" id="streakValue">0<span class="stat-word"> days</span></div>
+            <div class="stat-foot"><span class="stat-muted">Consecutive active days</span></div>
+          </article>
+        </section>
+
+        <section class="content-grid">
+          <article class="panel skill-panel" id="skills">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">KNOW YOUR NEXT MOVE</p>
+                <h2>Your skill landscape</h2>
+              </div>
+              <button class="text-button" type="button" id="viewSkillsButton">View all skills <span
+                  aria-hidden="true">→</span></button>
+            </div>
+            <p class="panel-description" id="skillsDescription">Your saved check-ins will appear here.</p>
+            <div class="skill-records" id="skillRecords" aria-live="polite"></div>
+            <div class="insight-banner"><span class="insight-icon" aria-hidden="true">✦</span>
+              <p id="insightText">Start a skill check-in to get a personalized learning path.</p><button class="insight-link" type="button"
+                data-scroll="#learning">Explore path <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="panel learning-panel" id="learning">
+            <div class="panel-heading learning-heading">
+              <div>
+                <p class="eyebrow">MADE FOR YOUR GOALS</p>
+                <h2>Your learning path</h2>
+              </div>
+              <button class="more-button" type="button" aria-label="More learning path options">···</button>
+            </div>
+            <div class="path-progress" id="pathProgress">
+              <span>WEEKLY LESSON GOAL</span><strong id="weeklyGoalText">0 of 5 lessons</strong>
+              <div class="progress-track"><i id="weeklyGoalProgress"></i></div>
+            </div>
+            <div class="course-list" id="courseList" aria-live="polite"></div>
+            <button class="button button-outline full-button" type="button" data-scroll="#learning">Explore your full
+              learning path <span aria-hidden="true">→</span></button>
+          </article>
+        </section>
+
+        <section class="panel career-analysis-panel" id="careerAnalysis" aria-labelledby="careerAnalysisTitle">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">COMPARE YOUR SKILLS WITH CAREER REQUIREMENTS</p>
+              <h2 id="careerAnalysisTitle">Career skill gap analysis</h2>
+            </div>
+          </div>
+          <p class="panel-description">Choose a career and assess your proficiency in its required skills.</p>
+          <form id="careerAnalysisForm">
+            <label class="form-label" for="careerRole">Career role</label>
+            <select id="careerRole" name="careerRole" required disabled>
+              <option value="">Loading career roles…</option>
+            </select>
+            <div class="career-skills-heading">
+              <span>Required skills</span>
+              <span>Choose your proficiency</span>
+            </div>
+            <div class="career-skill-inputs" id="careerSkillInputs">
+              <p class="empty-state">Career skills will appear after roles load.</p>
+            </div>
+            <button class="button button-primary career-analysis-submit" id="careerAnalysisSubmit" type="submit" disabled>
+              Analyze skill gaps <span aria-hidden="true">→</span>
+            </button>
+          </form>
+          <p class="career-analysis-message" id="careerAnalysisMessage" role="status" aria-live="polite"></p>
+          <section class="career-analysis-results" id="careerAnalysisResults" aria-live="polite" hidden>
+            <div class="career-match-summary">
+              <div>
+                <span class="career-match-label">WEIGHTED SKILL MATCH</span>
+                <strong id="careerMatchPercent">0%</strong>
+              </div>
+              <p id="careerSummaryText"></p>
+            </div>
+            <div class="career-results-table-wrap">
+              <table class="career-results-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Required skill</th>
+                    <th scope="col">Your level</th>
+                    <th scope="col">Required</th>
+                    <th scope="col">Importance</th>
+                    <th scope="col">Gap status</th>
+                  </tr>
+                </thead>
+                <tbody id="careerResultsBody"></tbody>
+              </table>
+            </div>
+            <section class="career-resource-section" aria-labelledby="careerResourcesTitle">
+              <div class="career-resource-heading">
+                <h3 id="careerResourcesTitle">Resources for your skill gaps</h3>
+                <p>Learning materials matched to the skills you marked as weak or not assessed.</p>
+              </div>
+              <div class="career-resources" id="careerResources"></div>
+            </section>
+            <section class="career-roadmap-section" aria-labelledby="careerRoadmapTitle">
+              <div class="career-resource-heading">
+                <p class="eyebrow">YOUR NEXT STEPS</p>
+                <h3 id="careerRoadmapTitle">Personalized learning roadmap</h3>
+                <p>Follow prerequisite-aware stages and finish with a practical project.</p>
+              </div>
+              <div id="careerRoadmapTimeline" aria-live="polite"></div>
+            </section>
+          </section>
+        </section>
+
+        <section class="bottom-grid">
+          <article class="panel focus-panel">
+            <div class="focus-illustration" aria-hidden="true">
+              <div class="focus-orbit orbit-one"></div>
+              <div class="focus-orbit orbit-two"></div><span>✦</span>
+            </div>
+            <div class="focus-copy">
+              <p class="eyebrow" id="coachEyebrow">YOUR NEXT STEP</p>
+              <h2 id="coachTitle">Start with a skill check-in.</h2>
+              <p id="coachCopy">Tell us what you want to learn and we’ll create your first path.</p>
+            </div>
+            <button class="button button-dark" id="coachButton" type="button">Start your assessment <span
+                aria-hidden="true">→</span></button>
+          </article>
+          <article class="panel achievements-panel" id="achievements">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">LOOK HOW FAR YOU’VE COME</p>
+                <h2>Recent wins</h2>
+              </div><a class="text-button" href="#achievements">All achievements <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="achievement-list" id="achievementList" aria-live="polite"></div>
+          </article>
+        </section>
+        <footer class="dashboard-footer"><span>Made for your next chapter.</span><span>Progress is personal. Keep going
+            <span aria-hidden="true">✳</span></span></footer>
+      </div>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="assessmentModal" hidden>
+    <section class="assessment-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" type="button" aria-label="Close assessment">×</button>
+      <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
+      <h2 id="modalTitle">Update your skill check-in</h2>
+      <p class="modal-copy">Choose a skill to focus on and we’ll refresh your personalized recommendations.</p>
+      <form id="assessmentForm">
+        <label class="form-label" for="focusSkill">What would you like to focus on?</label>
+        <select id="focusSkill" name="focusSkill">
+          <option value="Data analytics">Data analytics</option>
+          <option value="Design systems">Design systems</option>
+          <option value="Product strategy">Product strategy</option>
+          <option value="User research">User research</option>
+          <option value="Prototyping">Prototyping</option>
+          <option value="UI design">UI design</option>
+        </select>
+        <label class="form-label" for="confidence">How confident do you feel right now?</label>
+        <div class="range-labels"><span>Just starting</span><output id="confidenceOutput" for="confidence">3 /
+            5</output><span>Feeling great</span></div>
+        <input id="confidence" name="confidence" type="range" min="1" max="5" value="3">
+        <button class="button button-primary modal-submit" type="submit">Update my learning plan <span
+            aria-hidden="true">→</span></button>
+      </form>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+
+</html>
